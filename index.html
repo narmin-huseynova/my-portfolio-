@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Narmin Huseynova, Electrical and Electronics Engineering student at ADA University.">
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">N</span>
+        <span>Portfolio</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-contact" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span></span> Welcome to my portfolio</p>
+          <h1>Hi, I'm <span>Narmin Huseynova.</span></h1>
+          <p class="hero-text">
+            I'm an Electrical and Electronics Engineering student at ADA University. I enjoy solving challenging math problems, travelling, and doing sports. I'm currently developing my technical skills and exploring the world of engineering.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#about">About me</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <img class="profile-photo" src="images/narmin.jpg" alt="Portrait of Narmin Huseynova">
+          </div>
+          <a class="floating-card card-code" href="#about" aria-label="Learn about Narmin">
+            <strong>&lt;/&gt;</strong>
+            <span>Student</span>
+          </a>
+          <a class="floating-card card-project" href="#projects" aria-label="View Narmin's projects">
+            <strong>3</strong>
+            <span>Projects</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="discover-narmin">
+      <div class="container">
+        <article class="quiz-panel reveal">
+          <div class="quiz-heading">
+            <div>
+              <p class="about-kicker">Interactive quiz</p>
+              <h3>Discover Narmin</h3>
+            </div>
+            <div class="quiz-score" aria-live="polite">
+              <span>Score</span>
+              <strong id="quiz-score">0 / 5</strong>
+            </div>
+          </div>
+          <div class="quiz-progress" aria-hidden="true"><span id="quiz-progress"></span></div>
+          <div id="quiz-content" class="quiz-content"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow"><span></span> Get to know me</p>
+          <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+          <article class="about-story reveal">
+            <div>
+              <p class="about-kicker">01 / About Me</p>
+              <h3>A student with curiosity and determination.</h3>
+            </div>
+            <div class="about-story-copy">
+              <p>
+                My name is Narmin Huseynova. I am an Electrical and Electronics Engineering student at ADA University.
+              </p>
+              <p>
+                I enjoy mathematics, physics, technology, travelling, and sports. I would describe myself as a disciplined and determined person who likes learning new things and challenging herself.
+              </p>
+            </div>
+          </article>
+
+          <article class="education-panel reveal">
+            <div class="education-copy">
+              <p class="about-kicker">02 / My Education</p>
+              <h3>Building my foundation in science and engineering.</h3>
+              <ul class="education-list">
+                <li>I studied at Lyceum No. 132–134.</li>
+                <li>I started studying at ADA University in 2026.</li>
+                <li>My major is Electrical and Electronics Engineering.</li>
+                <li>My favourite subjects are Advanced Mathematics and Physics.</li>
+              </ul>
+            </div>
+            <div class="score-card" aria-label="DIM entrance exam score: 667.6">
+              <span class="score-label">DIM Entrance Exam</span>
+              <strong>667.6</strong>
+              <span class="score-caption">My achievement</span>
+            </div>
+          </article>
+
+          <article class="gymnastics-panel reveal">
+            <div class="gymnastics-number" aria-hidden="true">10</div>
+            <div class="gymnastics-copy">
+              <p class="about-kicker">03 / My Gymnastics Journey</p>
+              <h3>Ten years of discipline, artistry, and perseverance.</h3>
+              <p>
+                I practiced professional rhythmic gymnastics for 10 years. During this time, I participated in competitions and performances and received medals and certificates.
+              </p>
+              <p>
+                Gymnastics taught me discipline, patience, determination, and consistency. Although I don't practice professionally anymore, I still enjoy sports and staying active.
+              </p>
+            </div>
+          </article>
+
+          <article class="interests-panel reveal">
+            <div class="interests-heading">
+              <p class="about-kicker">04 / Interests &amp; Skills</p>
+              <h3>What inspires me and what I bring.</h3>
+            </div>
+            <div class="interest-grid">
+              <div class="interest-item">
+                <span>01</span>
+                <h4>Mathematics</h4>
+                <p>I enjoy solving challenging mathematical problems.</p>
+              </div>
+              <div class="interest-item">
+                <span>02</span>
+                <h4>Physics</h4>
+                <p>I like understanding scientific concepts and how things work.</p>
+              </div>
+              <div class="interest-item">
+                <span>03</span>
+                <h4>Engineering</h4>
+                <p>I am interested in technology and exploring different engineering fields.</p>
+              </div>
+              <div class="interest-item">
+                <span>04</span>
+                <h4>Travelling</h4>
+                <p>I love discovering new places and cultures.</p>
+              </div>
+            </div>
+            <div class="skill-tags" aria-label="Skills">
+              <span>Analytical Thinking</span>
+              <span>Problem Solving</span>
+              <span>Discipline</span>
+              <span>Determination</span>
+            </div>
+          </article>
+
+          <article class="goals-panel reveal">
+            <p class="about-kicker">05 / My Future Goals</p>
+            <div class="goals-copy">
+              <h3>My goal is to grow into a Chief Engineer.</h3>
+              <p>
+                My long-term goal is to become a Chief Engineer in the company where I will work in the future.
+              </p>
+              <p>
+                I want to gain more knowledge, improve my technical skills, and get practical experience. I haven't decided which specific engineering field I want to focus on yet because I am still exploring different areas.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-heading project-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> Selected work</p>
+            <h2>My <span>Projects</span></h2>
+          </div>
+          <p>University projects in digital logic, programming outreach, and robotics.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-art">
+              <img src="images/logic%20gates.jpeg" alt="Logic gates project circuit built on a breadboard" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+              <h3>Logic Gates &ndash; My First Step into Engineering</h3>
+              <div class="project-description">
+                <p>This project was my first step into the fascinating world of Electrical and Electronics Engineering. We explored the fundamentals of digital logic by working with AND, OR, and NOT gates to understand how binary inputs produce different outputs.</p>
+                <p>As an additional challenge, our team collaborated with another team to explore the XOR gate. This experience allowed us to exchange ideas, work together, and expand our understanding of digital electronics.</p>
+                <p>More than just a university project, it represents the beginning of my engineering journey and motivates me to explore more about technology and electronics.</p>
+              </div>
+              <div class="project-video-row">
+                <a class="project-video-button" href="https://youtu.be/kT6-0Wp2Jak?si=76uTP8l5x2IQAObU" target="_blank" rel="noopener noreferrer">Watch Video on YouTube <span aria-hidden="true">↗</span></a>
+                <p class="project-video-note">Opens in a new tab.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art">
+              <img src="images/hour%20of%20code.jpeg" alt="Hour of Code visit with children at Nur Children Home" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+              <h3>Hour of Code &ndash; Sharing Knowledge, Inspiring Young Minds</h3>
+              <div class="project-description">
+                <p>As part of our Hour of Code project, we visited Nur Children Home, where we introduced children to the basics of programming. We shared our knowledge, helped them discover the world of coding, and encouraged them to explore technology.</p>
+                <p>This experience was meaningful for both the children and our team. While helping them learn something new, we also developed our communication, teamwork, and teaching skills. It showed me how technology and education can bring people together and make a positive difference.</p>
+              </div>
+              <div class="project-video-row">
+                <a class="project-video-button" href="https://youtu.be/gRqgyFZ3UbI?si=sVYBYgRdReRlgZjh" target="_blank" rel="noopener noreferrer">Watch Video on YouTube <span aria-hidden="true">↗</span></a>
+                <p class="project-video-note">Opens in a new tab.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art">
+              <img src="images/robotics.jpeg" alt="LEGO Mindstorms EV3 robot following a black line" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+              <h3>Robotics &ndash; LEGO Mindstorms EV3 Line-Following Robot</h3>
+              <div class="project-description">
+                <p>In this project, our team programmed a LEGO Mindstorms EV3 robot designed to follow a black line. Using the code we developed, the robot was able to detect and follow the line along its path.</p>
+                <p>This project gave me a practical opportunity to explore robotics, programming, and the connection between hardware and software. Seeing our code come to life through the robot was an exciting part of my engineering journey.</p>
+              </div>
+              <div class="project-video-row">
+                <a class="project-video-button" href="https://youtu.be/H1H8ieoKyw8?si=cUOsgPpSW_1QFVAM" target="_blank" rel="noopener noreferrer">Watch Video on YouTube <span aria-hidden="true">↗</span></a>
+                <p class="project-video-note">Opens in a new tab.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner reveal">
+        <div>
+          <p class="eyebrow"><span></span> Let's connect</p>
+          <h2>Have a project in mind?</h2>
+        </div>
+        <a class="button button-primary" href="mailto:your.email@example.com">Send me a message <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-profile">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-mark">N</span>
+          <span>Portfolio</span>
+        </a>
+        <h2>Narmin Huseynova</h2>
+        <p>ADA University</p>
+        <p>Electrical and Electronics Engineering</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <p class="footer-label">Navigate</p>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+      </nav>
+
+      <div class="footer-social">
+        <p class="footer-label">Find me</p>
+        <a class="github-link" href="https://github.com/narmin-huseynova/my-portfolio-" target="_blank" rel="noopener noreferrer" aria-label="View this portfolio repository on GitHub" title="View this portfolio repository on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.51 2.87 8.34 6.84 9.69.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.2-3.37-1.2-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.36-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.35 9.35 0 0 1 12 6.5c.85 0 1.69.12 2.48.34 1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.89 0 1.36-.01 2.45-.01 2.78 0 .27.18.59.69.49A10.22 10.22 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </div>
+
+      <p class="footer-copyright">© <span id="year"></span> Narmin Huseynova. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

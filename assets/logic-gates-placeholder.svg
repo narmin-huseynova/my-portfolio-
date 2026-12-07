@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Logic gates project placeholder illustration</title>
+  <desc id="desc">An illustration of AND, OR, NOT, and XOR gates connected by digital signal lines.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1a2c"/>
+      <stop offset="1" stop-color="#132943"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#347eb5"/>
+      <stop offset="1" stop-color="#205078"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#background)"/>
+  <circle cx="690" cy="90" r="115" fill="#79c4ff" opacity=".07"/>
+  <circle cx="90" cy="435" r="145" fill="#79c4ff" opacity=".06"/>
+  <text x="54" y="66" fill="#79c4ff" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">DIGITAL LOGIC</text>
+  <text x="54" y="96" fill="#a7b8ce" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.5">PROJECT IMAGE PLACEHOLDER</text>
+  <g fill="none" stroke="#6ca9d5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <path d="M92 166h86m-86 40h86m-86 98h86m-86 40h86"/>
+    <path d="M350 186h124m-124 40h124m-124 78h124m-124 40h124"/>
+    <path d="M616 206h94m-94 118h94"/>
+  </g>
+  <g fill="#79c4ff">
+    <circle cx="92" cy="166" r="7"/><circle cx="92" cy="206" r="7"/>
+    <circle cx="92" cy="304" r="7"/><circle cx="92" cy="344" r="7"/>
+    <circle cx="710" cy="206" r="7"/><circle cx="710" cy="324" r="7"/>
+  </g>
+  <g fill="url(#chip)" stroke="#a9d8fa" stroke-width="4">
+    <path d="M180 144h62c44 0 66 23 66 42s-22 42-66 42h-62z"/>
+    <path d="M180 282h62c44 0 66 23 66 42s-22 42-66 42h-62z"/>
+    <path d="M474 180h92v52h-92z"/>
+    <path d="M474 300h92v52h-92z"/>
+  </g>
+  <circle cx="579" cy="206" r="13" fill="#79c4ff" stroke="#a9d8fa" stroke-width="4"/>
+  <circle cx="579" cy="326" r="13" fill="#79c4ff" stroke="#a9d8fa" stroke-width="4"/>
+  <g fill="#fff" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <text x="244" y="194">AND</text>
+    <text x="244" y="332">OR</text>
+    <text x="520" y="212">NOT</text>
+    <text x="520" y="332">XOR</text>
+  </g>
+  <rect x="54" y="408" width="692" height="1" fill="#79c4ff" opacity=".25"/>
+  <text x="54" y="445" fill="#79c4ff" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">AND  /  OR  /  NOT  /  XOR</text>
+</svg>

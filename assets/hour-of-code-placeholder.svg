@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Hour of Code project placeholder illustration</title>
+  <desc id="desc">A friendly illustration of learners gathered around a laptop with simple code symbols.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0c1c2e"/>
+      <stop offset="1" stop-color="#15334b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#142943"/>
+      <stop offset="1" stop-color="#203b59"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#background)"/>
+  <circle cx="690" cy="80" r="125" fill="#79c4ff" opacity=".08"/>
+  <circle cx="90" cy="420" r="150" fill="#79c4ff" opacity=".06"/>
+  <text x="54" y="66" fill="#79c4ff" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">HOUR OF CODE</text>
+  <text x="54" y="96" fill="#a7b8ce" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.5">PROJECT IMAGE PLACEHOLDER</text>
+  <path d="M193 361c26-71 85-109 144-84 50 21 55 76 101 83m-101-83c30-74 97-91 148-55 36 25 48 73 72 91" fill="none" stroke="#9bd5ff" stroke-width="5" stroke-dasharray="2 13" stroke-linecap="round" opacity=".5"/>
+  <g transform="translate(287 153)">
+    <rect x="0" y="0" width="230" height="150" rx="16" fill="url(#screen)" stroke="#6ca9d5" stroke-width="6"/>
+    <circle cx="18" cy="18" r="4" fill="#f3a978"/>
+    <circle cx="32" cy="18" r="4" fill="#f4d276"/>
+    <circle cx="46" cy="18" r="4" fill="#79c4ff"/>
+    <text x="38" y="83" fill="#9bd5ff" font-family="monospace" font-size="32" font-weight="700">&lt; / &gt;</text>
+    <path d="M83 153v24m64-24v24m-111 0h158l19 17H16z" fill="#8bbfe7"/>
+  </g>
+  <g>
+    <circle cx="206" cy="223" r="30" fill="#f0b78c"/>
+    <path d="M176 220c2-32 58-43 65 0-19-9-42-13-65 0" fill="#20354b"/>
+    <path d="M164 340c1-62 17-92 43-92s45 30 47 92" fill="#4a91c6"/>
+    <path d="M183 280l62 39" stroke="#f0b78c" stroke-width="16" stroke-linecap="round"/>
+    <circle cx="588" cy="224" r="30" fill="#d99870"/>
+    <path d="M558 222c3-37 60-40 65 0-17-12-43-13-65 0" fill="#20354b"/>
+    <path d="M544 340c2-62 17-92 44-92s44 30 46 92" fill="#79aeda"/>
+    <path d="M569 283l-53 40" stroke="#d99870" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <rect x="54" y="408" width="692" height="1" fill="#79c4ff" opacity=".25"/>
+  <text x="54" y="445" fill="#79c4ff" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">LEARN  /  SHARE  /  CREATE</text>
+</svg>
